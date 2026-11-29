@@ -377,6 +377,12 @@
       "title": "社会心理学（第11版，精装彩印）",
       "author": "[美] 戴维·迈尔斯",
       "date": "2026-11-28"
+    },
+    {
+      "id": "douban_38673122",
+      "title": "G.W.F.黑格尔",
+      "author": "[德] 汉斯·弗里德里希·富尔达",
+      "date": "2026-11-29"
     }
   ],
   "daily_notes": [
@@ -946,6 +952,15 @@
       "note_dir": "/home/runner/work/daily-book-note/daily-book-note/output/book-20261128-社会心理学第11版精",
       "slug": "book-20261128-社会心理学第11版精",
       "tags": "书单推荐,读书分享,社会心理学（第1,我的私人书单,书籍推荐,读书,心理学"
+    },
+    {
+      "date": "2026-11-29 17:45:23",
+      "book_id": "douban_38673122",
+      "book_title": "G.W.F.黑格尔",
+      "note_title": "翻到凌晨3点的神作",
+      "note_dir": "/home/runner/work/daily-book-note/daily-book-note/output/book-20261129-GWF黑格尔",
+      "slug": "book-20261129-GWF黑格尔",
+      "tags": "书单推荐,读书分享,G.W.F.黑格,我的私人书单,书籍推荐,读书,哲学"
     }
   ]
 }
