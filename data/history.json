@@ -383,6 +383,12 @@
       "title": "G.W.F.黑格尔",
       "author": "[德] 汉斯·弗里德里希·富尔达",
       "date": "2026-11-29"
+    },
+    {
+      "id": "douban_35005045",
+      "title": "夜晚的潜水艇",
+      "author": "陈春成",
+      "date": "2026-11-30"
     }
   ],
   "daily_notes": [
@@ -961,6 +967,15 @@
       "note_dir": "/home/runner/work/daily-book-note/daily-book-note/output/book-20261129-GWF黑格尔",
       "slug": "book-20261129-GWF黑格尔",
       "tags": "书单推荐,读书分享,G.W.F.黑格,我的私人书单,书籍推荐,读书,哲学"
+    },
+    {
+      "date": "2026-11-30 18:56:27",
+      "book_id": "douban_35005045",
+      "book_title": "夜晚的潜水艇",
+      "note_title": "熬夜看完《夜晚的潜水艇》",
+      "note_dir": "/home/runner/work/daily-book-note/daily-book-note/output/book-20261130-夜晚的潜水艇",
+      "slug": "book-20261130-夜晚的潜水艇",
+      "tags": "书单推荐,读书分享,夜晚的潜水艇,我的私人书单,书籍推荐,读书,小说推荐,小说"
     }
   ]
 }
