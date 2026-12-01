@@ -389,6 +389,12 @@
       "title": "夜晚的潜水艇",
       "author": "陈春成",
       "date": "2026-11-30"
+    },
+    {
+      "id": "douban_37491978",
+      "title": "品味与阶层",
+      "author": "[法] 蒂菲娜·里维埃尔",
+      "date": "2026-12-02"
     }
   ],
   "daily_notes": [
@@ -976,6 +982,15 @@
       "note_dir": "/home/runner/work/daily-book-note/daily-book-note/output/book-20261130-夜晚的潜水艇",
       "slug": "book-20261130-夜晚的潜水艇",
       "tags": "书单推荐,读书分享,夜晚的潜水艇,我的私人书单,书籍推荐,读书,小说推荐,小说"
+    },
+    {
+      "date": "2026-12-02 02:29:10",
+      "book_id": "douban_37491978",
+      "book_title": "品味与阶层",
+      "note_title": "读完这本书我沉默了",
+      "note_dir": "/home/runner/work/daily-book-note/daily-book-note/output/book-20261202-品味与阶层",
+      "slug": "book-20261202-品味与阶层",
+      "tags": "书单推荐,读书分享,品味与阶层,我的私人书单,书籍推荐,读书,社会"
     }
   ]
 }
