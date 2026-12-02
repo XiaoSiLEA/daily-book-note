@@ -395,6 +395,12 @@
       "title": "品味与阶层",
       "author": "[法] 蒂菲娜·里维埃尔",
       "date": "2026-12-02"
+    },
+    {
+      "id": "douban_38461487",
+      "title": "落在我身上的雨",
+      "author": "陆庆屹",
+      "date": "2026-12-03"
     }
   ],
   "daily_notes": [
@@ -991,6 +997,15 @@
       "note_dir": "/home/runner/work/daily-book-note/daily-book-note/output/book-20261202-品味与阶层",
       "slug": "book-20261202-品味与阶层",
       "tags": "书单推荐,读书分享,品味与阶层,我的私人书单,书籍推荐,读书,社会"
+    },
+    {
+      "date": "2026-12-03 07:43:35",
+      "book_id": "douban_38461487",
+      "book_title": "落在我身上的雨",
+      "note_title": "《落在我身上的…》太绝了",
+      "note_dir": "/home/runner/work/daily-book-note/daily-book-note/output/book-20261203-落在我身上的雨",
+      "slug": "book-20261203-落在我身上的雨",
+      "tags": "书单推荐,读书分享,落在我身上的雨,我的私人书单,书籍推荐,读书,文学"
     }
   ]
 }
