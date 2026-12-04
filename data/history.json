@@ -401,6 +401,12 @@
       "title": "落在我身上的雨",
       "author": "陆庆屹",
       "date": "2026-12-03"
+    },
+    {
+      "id": "douban_36591182",
+      "title": "心理学与生活 (第20版)",
+      "author": "[美] 理查德·格里格",
+      "date": "2026-12-04"
     }
   ],
   "daily_notes": [
@@ -1006,6 +1012,15 @@
       "note_dir": "/home/runner/work/daily-book-note/daily-book-note/output/book-20261203-落在我身上的雨",
       "slug": "book-20261203-落在我身上的雨",
       "tags": "书单推荐,读书分享,落在我身上的雨,我的私人书单,书籍推荐,读书,文学"
+    },
+    {
+      "date": "2026-12-04 10:47:10",
+      "book_id": "douban_36591182",
+      "book_title": "心理学与生活 (第20版)",
+      "note_title": "被这本书狠狠戳中",
+      "note_dir": "/home/runner/work/daily-book-note/daily-book-note/output/book-20261204-心理学与生活第20版",
+      "slug": "book-20261204-心理学与生活第20版",
+      "tags": "书单推荐,读书分享,心理学与生活 (,我的私人书单,书籍推荐,读书,心理学"
     }
   ]
 }
