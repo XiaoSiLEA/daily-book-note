@@ -407,6 +407,12 @@
       "title": "心理学与生活 (第20版)",
       "author": "[美] 理查德·格里格",
       "date": "2026-12-04"
+    },
+    {
+      "id": "douban_26878124",
+      "title": "我的天才女友",
+      "author": "[意] 埃莱娜·费兰特",
+      "date": "2026-12-05"
     }
   ],
   "daily_notes": [
@@ -1021,6 +1027,15 @@
       "note_dir": "/home/runner/work/daily-book-note/daily-book-note/output/book-20261204-心理学与生活第20版",
       "slug": "book-20261204-心理学与生活第20版",
       "tags": "书单推荐,读书分享,心理学与生活 (,我的私人书单,书籍推荐,读书,心理学"
+    },
+    {
+      "date": "2026-12-05 18:04:11",
+      "book_id": "douban_26878124",
+      "book_title": "我的天才女友",
+      "note_title": "《我的天才女友》太绝了",
+      "note_dir": "/home/runner/work/daily-book-note/daily-book-note/output/book-20261205-我的天才女友",
+      "slug": "book-20261205-我的天才女友",
+      "tags": "书单推荐,读书分享,我的天才女友,我的私人书单,书籍推荐,读书,成长书单,成长"
     }
   ]
 }
