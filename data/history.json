@@ -413,6 +413,12 @@
       "title": "我的天才女友",
       "author": "[意] 埃莱娜·费兰特",
       "date": "2026-12-05"
+    },
+    {
+      "id": "douban_39004007",
+      "title": "杜甫的历史图景：战乱",
+      "author": "王炳文",
+      "date": "2026-12-06"
     }
   ],
   "daily_notes": [
@@ -1036,6 +1042,15 @@
       "note_dir": "/home/runner/work/daily-book-note/daily-book-note/output/book-20261205-我的天才女友",
       "slug": "book-20261205-我的天才女友",
       "tags": "书单推荐,读书分享,我的天才女友,我的私人书单,书籍推荐,读书,成长书单,成长"
+    },
+    {
+      "date": "2026-12-06 17:46:55",
+      "book_id": "douban_39004007",
+      "book_title": "杜甫的历史图景：战乱",
+      "note_title": "《杜甫的历史图…》太绝了",
+      "note_dir": "/home/runner/work/daily-book-note/daily-book-note/output/book-20261206-杜甫的历史图景战乱",
+      "slug": "book-20261206-杜甫的历史图景战乱",
+      "tags": "书单推荐,读书分享,杜甫的历史图景：,我的私人书单,书籍推荐,读书,传记"
     }
   ]
 }
