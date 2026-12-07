@@ -419,6 +419,12 @@
       "title": "杜甫的历史图景：战乱",
       "author": "王炳文",
       "date": "2026-12-06"
+    },
+    {
+      "id": "douban_38495054",
+      "title": "活水",
+      "author": "[英] 罗伯特·麦克法伦",
+      "date": "2026-12-07"
     }
   ],
   "daily_notes": [
@@ -1051,6 +1057,15 @@
       "note_dir": "/home/runner/work/daily-book-note/daily-book-note/output/book-20261206-杜甫的历史图景战乱",
       "slug": "book-20261206-杜甫的历史图景战乱",
       "tags": "书单推荐,读书分享,杜甫的历史图景：,我的私人书单,书籍推荐,读书,传记"
+    },
+    {
+      "date": "2026-12-07 18:53:50",
+      "book_id": "douban_38495054",
+      "book_title": "活水",
+      "note_title": "《活水》太绝了",
+      "note_dir": "/home/runner/work/daily-book-note/daily-book-note/output/book-20261207-活水",
+      "slug": "book-20261207-活水",
+      "tags": "书单推荐,读书分享,活水,我的私人书单,书籍推荐,读书,文学"
     }
   ]
 }
