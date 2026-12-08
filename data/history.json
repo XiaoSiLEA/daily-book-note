@@ -425,6 +425,12 @@
       "title": "活水",
       "author": "[英] 罗伯特·麦克法伦",
       "date": "2026-12-07"
+    },
+    {
+      "id": "douban_38616053",
+      "title": "自由之火",
+      "author": "[德] 沃尔夫拉姆·艾伦伯格",
+      "date": "2026-12-08"
     }
   ],
   "daily_notes": [
@@ -1066,6 +1072,15 @@
       "note_dir": "/home/runner/work/daily-book-note/daily-book-note/output/book-20261207-活水",
       "slug": "book-20261207-活水",
       "tags": "书单推荐,读书分享,活水,我的私人书单,书籍推荐,读书,文学"
+    },
+    {
+      "date": "2026-12-08 20:44:22",
+      "book_id": "douban_38616053",
+      "book_title": "自由之火",
+      "note_title": "被这本书狠狠戳中",
+      "note_dir": "/home/runner/work/daily-book-note/daily-book-note/output/book-20261208-自由之火",
+      "slug": "book-20261208-自由之火",
+      "tags": "书单推荐,读书分享,自由之火,我的私人书单,书籍推荐,读书,哲学"
     }
   ]
 }
