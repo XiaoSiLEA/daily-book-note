@@ -431,6 +431,12 @@
       "title": "自由之火",
       "author": "[德] 沃尔夫拉姆·艾伦伯格",
       "date": "2026-12-08"
+    },
+    {
+      "id": "douban_1003479",
+      "title": "中国历代政治得失",
+      "author": "钱穆",
+      "date": "2026-12-09"
     }
   ],
   "daily_notes": [
@@ -1081,6 +1087,15 @@
       "note_dir": "/home/runner/work/daily-book-note/daily-book-note/output/book-20261208-自由之火",
       "slug": "book-20261208-自由之火",
       "tags": "书单推荐,读书分享,自由之火,我的私人书单,书籍推荐,读书,哲学"
+    },
+    {
+      "date": "2026-12-09 22:07:23",
+      "book_id": "douban_1003479",
+      "book_title": "中国历代政治得失",
+      "note_title": "熬夜看完《中国历代政治…》",
+      "note_dir": "/home/runner/work/daily-book-note/daily-book-note/output/book-20261209-中国历代政治得失",
+      "slug": "book-20261209-中国历代政治得失",
+      "tags": "书单推荐,读书分享,中国历代政治得失,我的私人书单,书籍推荐,读书,历史书单,历史"
     }
   ]
 }
