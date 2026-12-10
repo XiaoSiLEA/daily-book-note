@@ -437,6 +437,12 @@
       "title": "中国历代政治得失",
       "author": "钱穆",
       "date": "2026-12-09"
+    },
+    {
+      "id": "douban_38176014",
+      "title": "咚咚吊桥，坠落",
+      "author": "[日] 绫辻行人",
+      "date": "2026-12-11"
     }
   ],
   "daily_notes": [
@@ -1096,6 +1102,15 @@
       "note_dir": "/home/runner/work/daily-book-note/daily-book-note/output/book-20261209-中国历代政治得失",
       "slug": "book-20261209-中国历代政治得失",
       "tags": "书单推荐,读书分享,中国历代政治得失,我的私人书单,书籍推荐,读书,历史书单,历史"
+    },
+    {
+      "date": "2026-12-11 00:16:42",
+      "book_id": "douban_38176014",
+      "book_title": "咚咚吊桥，坠落",
+      "note_title": "为什么没人推《咚咚吊桥，坠…》",
+      "note_dir": "/home/runner/work/daily-book-note/daily-book-note/output/book-20261211-咚咚吊桥坠落",
+      "slug": "book-20261211-咚咚吊桥坠落",
+      "tags": "书单推荐,读书分享,咚咚吊桥，坠落,我的私人书单,书籍推荐,读书,推理小说,推理"
     }
   ]
 }
