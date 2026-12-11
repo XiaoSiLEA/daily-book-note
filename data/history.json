@@ -443,6 +443,12 @@
       "title": "咚咚吊桥，坠落",
       "author": "[日] 绫辻行人",
       "date": "2026-12-11"
+    },
+    {
+      "id": "douban_36832093",
+      "title": "方舟",
+      "author": "[日] 夕木春央",
+      "date": "2026-12-12"
     }
   ],
   "daily_notes": [
@@ -1111,6 +1117,15 @@
       "note_dir": "/home/runner/work/daily-book-note/daily-book-note/output/book-20261211-咚咚吊桥坠落",
       "slug": "book-20261211-咚咚吊桥坠落",
       "tags": "书单推荐,读书分享,咚咚吊桥，坠落,我的私人书单,书籍推荐,读书,推理小说,推理"
+    },
+    {
+      "date": "2026-12-12 01:30:48",
+      "book_id": "douban_36832093",
+      "book_title": "方舟",
+      "note_title": "想推荐给所有人的书",
+      "note_dir": "/home/runner/work/daily-book-note/daily-book-note/output/book-20261212-方舟",
+      "slug": "book-20261212-方舟",
+      "tags": "书单推荐,读书分享,方舟,我的私人书单,书籍推荐,读书,推理小说,推理"
     }
   ]
 }
