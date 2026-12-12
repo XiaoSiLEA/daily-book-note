@@ -449,6 +449,12 @@
       "title": "方舟",
       "author": "[日] 夕木春央",
       "date": "2026-12-12"
+    },
+    {
+      "id": "douban_36986587",
+      "title": "我的骨头没有忘记",
+      "author": "[美] 斯蒂芬妮·胡",
+      "date": "2026-12-13"
     }
   ],
   "daily_notes": [
@@ -1126,6 +1132,15 @@
       "note_dir": "/home/runner/work/daily-book-note/daily-book-note/output/book-20261212-方舟",
       "slug": "book-20261212-方舟",
       "tags": "书单推荐,读书分享,方舟,我的私人书单,书籍推荐,读书,推理小说,推理"
+    },
+    {
+      "date": "2026-12-13 00:24:29",
+      "book_id": "douban_36986587",
+      "book_title": "我的骨头没有忘记",
+      "note_title": "读完这本书我沉默了",
+      "note_dir": "/home/runner/work/daily-book-note/daily-book-note/output/book-20261213-我的骨头没有忘记",
+      "slug": "book-20261213-我的骨头没有忘记",
+      "tags": "书单推荐,读书分享,我的骨头没有忘记,我的私人书单,书籍推荐,读书,心理学"
     }
   ]
 }
