@@ -455,6 +455,12 @@
       "title": "我的骨头没有忘记",
       "author": "[美] 斯蒂芬妮·胡",
       "date": "2026-12-13"
+    },
+    {
+      "id": "douban_37118766",
+      "title": "安史之乱",
+      "author": "张诗坪、胡可奇",
+      "date": "2026-12-13"
     }
   ],
   "daily_notes": [
@@ -1141,6 +1147,15 @@
       "note_dir": "/home/runner/work/daily-book-note/daily-book-note/output/book-20261213-我的骨头没有忘记",
       "slug": "book-20261213-我的骨头没有忘记",
       "tags": "书单推荐,读书分享,我的骨头没有忘记,我的私人书单,书籍推荐,读书,心理学"
+    },
+    {
+      "date": "2026-12-13 23:23:54",
+      "book_id": "douban_37118766",
+      "book_title": "安史之乱",
+      "note_title": "《安史之乱》读完哭了",
+      "note_dir": "/home/runner/work/daily-book-note/daily-book-note/output/book-20261213-安史之乱",
+      "slug": "book-20261213-安史之乱",
+      "tags": "书单推荐,读书分享,安史之乱,我的私人书单,书籍推荐,读书,历史书单,历史"
     }
   ]
 }
