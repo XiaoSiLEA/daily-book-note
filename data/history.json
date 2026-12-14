@@ -461,6 +461,12 @@
       "title": "安史之乱",
       "author": "张诗坪、胡可奇",
       "date": "2026-12-13"
+    },
+    {
+      "id": "douban_38263071",
+      "title": "燕台晴雪",
+      "author": "马庚声",
+      "date": "2026-12-15"
     }
   ],
   "daily_notes": [
@@ -1156,6 +1162,15 @@
       "note_dir": "/home/runner/work/daily-book-note/daily-book-note/output/book-20261213-安史之乱",
       "slug": "book-20261213-安史之乱",
       "tags": "书单推荐,读书分享,安史之乱,我的私人书单,书籍推荐,读书,历史书单,历史"
+    },
+    {
+      "date": "2026-12-15 00:45:40",
+      "book_id": "douban_38263071",
+      "book_title": "燕台晴雪",
+      "note_title": "《燕台晴雪》太绝了",
+      "note_dir": "/home/runner/work/daily-book-note/daily-book-note/output/book-20261215-燕台晴雪",
+      "slug": "book-20261215-燕台晴雪",
+      "tags": "书单推荐,读书分享,燕台晴雪,我的私人书单,书籍推荐,读书,成长书单,成长"
     }
   ]
 }
