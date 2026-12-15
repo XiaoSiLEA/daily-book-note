@@ -467,6 +467,12 @@
       "title": "燕台晴雪",
       "author": "马庚声",
       "date": "2026-12-15"
+    },
+    {
+      "id": "douban_38532617",
+      "title": "地图谜案",
+      "author": "[日] 雨穴",
+      "date": "2026-12-16"
     }
   ],
   "daily_notes": [
@@ -1171,6 +1177,15 @@
       "note_dir": "/home/runner/work/daily-book-note/daily-book-note/output/book-20261215-燕台晴雪",
       "slug": "book-20261215-燕台晴雪",
       "tags": "书单推荐,读书分享,燕台晴雪,我的私人书单,书籍推荐,读书,成长书单,成长"
+    },
+    {
+      "date": "2026-12-16 05:06:18",
+      "book_id": "douban_38532617",
+      "book_title": "地图谜案",
+      "note_title": "被这本书狠狠戳中",
+      "note_dir": "/home/runner/work/daily-book-note/daily-book-note/output/book-20261216-地图谜案",
+      "slug": "book-20261216-地图谜案",
+      "tags": "书单推荐,读书分享,地图谜案,我的私人书单,书籍推荐,读书,小说推荐,小说"
     }
   ]
 }
