@@ -473,6 +473,12 @@
       "title": "地图谜案",
       "author": "[日] 雨穴",
       "date": "2026-12-16"
+    },
+    {
+      "id": "douban_37193891",
+      "title": "愿你可以自在张扬",
+      "author": "刘开心",
+      "date": "2026-12-16"
     }
   ],
   "daily_notes": [
@@ -1186,6 +1192,15 @@
       "note_dir": "/home/runner/work/daily-book-note/daily-book-note/output/book-20261216-地图谜案",
       "slug": "book-20261216-地图谜案",
       "tags": "书单推荐,读书分享,地图谜案,我的私人书单,书籍推荐,读书,小说推荐,小说"
+    },
+    {
+      "date": "2026-12-16 21:05:52",
+      "book_id": "douban_37193891",
+      "book_title": "愿你可以自在张扬",
+      "note_title": "想推荐给所有人的书",
+      "note_dir": "/home/runner/work/daily-book-note/daily-book-note/output/book-20261216-愿你可以自在张扬",
+      "slug": "book-20261216-愿你可以自在张扬",
+      "tags": "书单推荐,读书分享,愿你可以自在张扬,我的私人书单,书籍推荐,读书,成长书单,成长"
     }
   ]
 }
