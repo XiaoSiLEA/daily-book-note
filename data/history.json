@@ -485,6 +485,12 @@
       "title": "爱的辛劳",
       "author": "[美] 斯蒂芬·格罗斯",
       "date": "2026-12-17"
+    },
+    {
+      "id": "douban_36096287",
+      "title": "东京八平米",
+      "author": "[日]吉井忍",
+      "date": "2026-12-18"
     }
   ],
   "daily_notes": [
@@ -1216,6 +1222,15 @@
       "note_dir": "/home/runner/work/daily-book-note/daily-book-note/output/book-20261217-爱的辛劳",
       "slug": "book-20261217-爱的辛劳",
       "tags": "书单推荐,读书分享,爱的辛劳,我的私人书单,书籍推荐,读书,心理学"
+    },
+    {
+      "date": "2026-12-18 15:40:53",
+      "book_id": "douban_36096287",
+      "book_title": "东京八平米",
+      "note_title": "读完后劲太大了…",
+      "note_dir": "/home/runner/work/daily-book-note/daily-book-note/output/book-20261218-东京八平米",
+      "slug": "book-20261218-东京八平米",
+      "tags": "书单推荐,读书分享,东京八平米,我的私人书单,书籍推荐,读书,社会"
     }
   ]
 }
