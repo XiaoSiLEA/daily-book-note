@@ -491,6 +491,12 @@
       "title": "东京八平米",
       "author": "[日]吉井忍",
       "date": "2026-12-18"
+    },
+    {
+      "id": "douban_37866616",
+      "title": "凶手就在聊天记录中",
+      "author": "[英] 珍妮丝・哈雷特",
+      "date": "2026-12-19"
     }
   ],
   "daily_notes": [
@@ -1231,6 +1237,15 @@
       "note_dir": "/home/runner/work/daily-book-note/daily-book-note/output/book-20261218-东京八平米",
       "slug": "book-20261218-东京八平米",
       "tags": "书单推荐,读书分享,东京八平米,我的私人书单,书籍推荐,读书,社会"
+    },
+    {
+      "date": "2026-12-19 15:21:08",
+      "book_id": "douban_37866616",
+      "book_title": "凶手就在聊天记录中",
+      "note_title": "《凶手就在聊天…》读完哭了",
+      "note_dir": "/home/runner/work/daily-book-note/daily-book-note/output/book-20261219-凶手就在聊天记录中",
+      "slug": "book-20261219-凶手就在聊天记录中",
+      "tags": "书单推荐,读书分享,凶手就在聊天记录,我的私人书单,书籍推荐,读书,推理小说,推理"
     }
   ]
 }
