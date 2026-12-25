@@ -521,6 +521,12 @@
       "title": "自由是一种没治的病",
       "author": "[斯洛文尼亚] 斯拉沃热·齐泽克",
       "date": "2026-12-24"
+    },
+    {
+      "id": "douban_38547014",
+      "title": "存在的考验",
+      "author": "陈斯一",
+      "date": "2026-12-25"
     }
   ],
   "daily_notes": [
@@ -1306,6 +1312,15 @@
       "note_dir": "/home/runner/work/daily-book-note/daily-book-note/output/book-20261224-自由是一种没治的病",
       "slug": "book-20261224-自由是一种没治的病",
       "tags": "书单推荐,读书分享,自由是一种没治的,我的私人书单,书籍推荐,读书,哲学"
+    },
+    {
+      "date": "2026-12-25 16:28:38",
+      "book_id": "douban_38547014",
+      "book_title": "存在的考验",
+      "note_title": "翻到凌晨3点的神作",
+      "note_dir": "/home/runner/work/daily-book-note/daily-book-note/output/book-20261225-存在的考验",
+      "slug": "book-20261225-存在的考验",
+      "tags": "书单推荐,读书分享,存在的考验,我的私人书单,书籍推荐,读书,哲学"
     }
   ]
 }
