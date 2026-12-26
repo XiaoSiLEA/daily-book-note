@@ -527,6 +527,12 @@
       "title": "存在的考验",
       "author": "陈斯一",
       "date": "2026-12-25"
+    },
+    {
+      "id": "douban_37434517",
+      "title": "素水",
+      "author": "[加]安妮·卡森",
+      "date": "2026-12-26"
     }
   ],
   "daily_notes": [
@@ -1321,6 +1327,15 @@
       "note_dir": "/home/runner/work/daily-book-note/daily-book-note/output/book-20261225-存在的考验",
       "slug": "book-20261225-存在的考验",
       "tags": "书单推荐,读书分享,存在的考验,我的私人书单,书籍推荐,读书,哲学"
+    },
+    {
+      "date": "2026-12-26 16:03:42",
+      "book_id": "douban_37434517",
+      "book_title": "素水",
+      "note_title": "《素水》太绝了",
+      "note_dir": "/home/runner/work/daily-book-note/daily-book-note/output/book-20261226-素水",
+      "slug": "book-20261226-素水",
+      "tags": "书单推荐,读书分享,素水,我的私人书单,书籍推荐,读书,文学"
     }
   ]
 }
