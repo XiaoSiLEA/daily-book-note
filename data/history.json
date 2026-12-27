@@ -533,6 +533,12 @@
       "title": "素水",
       "author": "[加]安妮·卡森",
       "date": "2026-12-26"
+    },
+    {
+      "id": "douban_37938902",
+      "title": "地雷格力高",
+      "author": "[日] 青崎有吾",
+      "date": "2026-12-27"
     }
   ],
   "daily_notes": [
@@ -1336,6 +1342,15 @@
       "note_dir": "/home/runner/work/daily-book-note/daily-book-note/output/book-20261226-素水",
       "slug": "book-20261226-素水",
       "tags": "书单推荐,读书分享,素水,我的私人书单,书籍推荐,读书,文学"
+    },
+    {
+      "date": "2026-12-27 16:04:50",
+      "book_id": "douban_37938902",
+      "book_title": "地雷格力高",
+      "note_title": "读完后劲太大了…",
+      "note_dir": "/home/runner/work/daily-book-note/daily-book-note/output/book-20261227-地雷格力高",
+      "slug": "book-20261227-地雷格力高",
+      "tags": "书单推荐,读书分享,地雷格力高,我的私人书单,书籍推荐,读书,推理小说,推理"
     }
   ]
 }
