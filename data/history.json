@@ -539,6 +539,12 @@
       "title": "地雷格力高",
       "author": "[日] 青崎有吾",
       "date": "2026-12-27"
+    },
+    {
+      "id": "douban_30122152",
+      "title": "小镇喧嚣",
+      "author": "吴毅",
+      "date": "2026-12-28"
     }
   ],
   "daily_notes": [
@@ -1351,6 +1357,15 @@
       "note_dir": "/home/runner/work/daily-book-note/daily-book-note/output/book-20261227-地雷格力高",
       "slug": "book-20261227-地雷格力高",
       "tags": "书单推荐,读书分享,地雷格力高,我的私人书单,书籍推荐,读书,推理小说,推理"
+    },
+    {
+      "date": "2026-12-28 17:14:29",
+      "book_id": "douban_30122152",
+      "book_title": "小镇喧嚣",
+      "note_title": "《小镇喧嚣》读完哭了",
+      "note_dir": "/home/runner/work/daily-book-note/daily-book-note/output/book-20261228-小镇喧嚣",
+      "slug": "book-20261228-小镇喧嚣",
+      "tags": "书单推荐,读书分享,小镇喧嚣,我的私人书单,书籍推荐,读书,社会"
     }
   ]
 }
