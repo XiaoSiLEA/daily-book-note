@@ -545,6 +545,12 @@
       "title": "小镇喧嚣",
       "author": "吴毅",
       "date": "2026-12-28"
+    },
+    {
+      "id": "douban_33440205",
+      "title": "你当像鸟飞往你的山",
+      "author": "[美] 塔拉·韦斯特弗",
+      "date": "2026-12-29"
     }
   ],
   "daily_notes": [
@@ -1366,6 +1372,15 @@
       "note_dir": "/home/runner/work/daily-book-note/daily-book-note/output/book-20261228-小镇喧嚣",
       "slug": "book-20261228-小镇喧嚣",
       "tags": "书单推荐,读书分享,小镇喧嚣,我的私人书单,书籍推荐,读书,社会"
+    },
+    {
+      "date": "2026-12-29 17:00:33",
+      "book_id": "douban_33440205",
+      "book_title": "你当像鸟飞往你的山",
+      "note_title": "这本书真的值得读吗",
+      "note_dir": "/home/runner/work/daily-book-note/daily-book-note/output/book-20261229-你当像鸟飞往你的山",
+      "slug": "book-20261229-你当像鸟飞往你的山",
+      "tags": "书单推荐,读书分享,你当像鸟飞往你的,我的私人书单,书籍推荐,读书,成长书单,成长"
     }
   ]
 }
