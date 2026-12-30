@@ -551,6 +551,12 @@
       "title": "你当像鸟飞往你的山",
       "author": "[美] 塔拉·韦斯特弗",
       "date": "2026-12-29"
+    },
+    {
+      "id": "douban_38596791",
+      "title": "个体生活",
+      "author": "[德] 吕迪格尔·萨弗兰斯基",
+      "date": "2026-12-30"
     }
   ],
   "daily_notes": [
@@ -1381,6 +1387,15 @@
       "note_dir": "/home/runner/work/daily-book-note/daily-book-note/output/book-20261229-你当像鸟飞往你的山",
       "slug": "book-20261229-你当像鸟飞往你的山",
       "tags": "书单推荐,读书分享,你当像鸟飞往你的,我的私人书单,书籍推荐,读书,成长书单,成长"
+    },
+    {
+      "date": "2026-12-30 16:55:21",
+      "book_id": "douban_38596791",
+      "book_title": "个体生活",
+      "note_title": "翻到凌晨3点的神作",
+      "note_dir": "/home/runner/work/daily-book-note/daily-book-note/output/book-20261230-个体生活",
+      "slug": "book-20261230-个体生活",
+      "tags": "书单推荐,读书分享,个体生活,我的私人书单,书籍推荐,读书,哲学"
     }
   ]
 }
