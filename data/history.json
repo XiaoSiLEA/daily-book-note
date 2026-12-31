@@ -557,6 +557,12 @@
       "title": "个体生活",
       "author": "[德] 吕迪格尔·萨弗兰斯基",
       "date": "2026-12-30"
+    },
+    {
+      "id": "douban_37455862",
+      "title": "涉过意识之流",
+      "author": "[荷] 杜布拉夫卡·乌格雷西奇",
+      "date": "2026-12-31"
     }
   ],
   "daily_notes": [
@@ -1396,6 +1402,15 @@
       "note_dir": "/home/runner/work/daily-book-note/daily-book-note/output/book-20261230-个体生活",
       "slug": "book-20261230-个体生活",
       "tags": "书单推荐,读书分享,个体生活,我的私人书单,书籍推荐,读书,哲学"
+    },
+    {
+      "date": "2026-12-31 16:53:40",
+      "book_id": "douban_37455862",
+      "book_title": "涉过意识之流",
+      "note_title": "想推荐给所有人的书",
+      "note_dir": "/home/runner/work/daily-book-note/daily-book-note/output/book-20261231-涉过意识之流",
+      "slug": "book-20261231-涉过意识之流",
+      "tags": "书单推荐,读书分享,涉过意识之流,我的私人书单,书籍推荐,读书,文学"
     }
   ]
 }
