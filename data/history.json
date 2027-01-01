@@ -563,6 +563,12 @@
       "title": "涉过意识之流",
       "author": "[荷] 杜布拉夫卡·乌格雷西奇",
       "date": "2026-12-31"
+    },
+    {
+      "id": "douban_38490032",
+      "title": "共鸣",
+      "author": "[德] 哈特穆特·罗萨",
+      "date": "2027-01-01"
     }
   ],
   "daily_notes": [
@@ -1411,6 +1417,15 @@
       "note_dir": "/home/runner/work/daily-book-note/daily-book-note/output/book-20261231-涉过意识之流",
       "slug": "book-20261231-涉过意识之流",
       "tags": "书单推荐,读书分享,涉过意识之流,我的私人书单,书籍推荐,读书,文学"
+    },
+    {
+      "date": "2027-01-01 17:11:47",
+      "book_id": "douban_38490032",
+      "book_title": "共鸣",
+      "note_title": "翻到凌晨3点的神作",
+      "note_dir": "/home/runner/work/daily-book-note/daily-book-note/output/book-20270101-共鸣",
+      "slug": "book-20270101-共鸣",
+      "tags": "书单推荐,读书分享,共鸣,我的私人书单,书籍推荐,读书,哲学"
     }
   ]
 }
