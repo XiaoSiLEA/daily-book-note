@@ -569,6 +569,12 @@
       "title": "共鸣",
       "author": "[德] 哈特穆特·罗萨",
       "date": "2027-01-01"
+    },
+    {
+      "id": "douban_5363767",
+      "title": "三体Ⅲ",
+      "author": "刘慈欣",
+      "date": "2027-01-02"
     }
   ],
   "daily_notes": [
@@ -1426,6 +1432,15 @@
       "note_dir": "/home/runner/work/daily-book-note/daily-book-note/output/book-20270101-共鸣",
       "slug": "book-20270101-共鸣",
       "tags": "书单推荐,读书分享,共鸣,我的私人书单,书籍推荐,读书,哲学"
+    },
+    {
+      "date": "2027-01-02 16:44:39",
+      "book_id": "douban_5363767",
+      "book_title": "三体Ⅲ",
+      "note_title": "熬夜看完《三体Ⅲ》",
+      "note_dir": "/home/runner/work/daily-book-note/daily-book-note/output/book-20270102-三体Ⅲ",
+      "slug": "book-20270102-三体Ⅲ",
+      "tags": "书单推荐,读书分享,三体Ⅲ,我的私人书单,书籍推荐,读书,科幻小说,科幻"
     }
   ]
 }
